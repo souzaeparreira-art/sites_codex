@@ -5,7 +5,7 @@ window.SITE = {
   whatsapp: { numero: "", mensagem: "Olá! Quero conhecer a Aula Experimental da Park Piracicaba." },
   contato: { email: "" },
   // URL relativa de um backend próprio. Nenhum token privado deve ser colocado aqui.
-  leadEndpoint: "",
+  leadEndpoint: "/api/lead",
   dominio: "",
   frames: { total: 0, desktop: "", mobile: "" },
   tracking: { ativo: false }
